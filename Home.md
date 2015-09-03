@@ -14,3 +14,7 @@ If there are tokens from both players on the same states, tokens from both playe
 Thus, bidding on the same state destroys tokens, and so potential gain from both players.
 
 Once the players have no tokens left, the seconds phase of then game starts:
+Each turn, each player can decide to move the same definite amount of token from a territory to one of its neighbors.
+Just like in the previous phase, each players make his moves without knowledge of the other player's moves, and one both player are done, tokens are moved, and state with tokens from both player are resolved just like the previous phase.
+
+In the end, each player gets one point for each token left on the board, plus points for each states he or she controls (with a chip, or by surrounding it with chips) according to his value for each states.
